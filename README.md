@@ -86,6 +86,8 @@ The platform demonstrates hybrid database architecture, database replication, qu
 ![DBA Monitoring](assets/dba-monitoring.png)
 
 ### 8. ⚡ Dashboard Image
+<img width="1461" height="799" alt="Screenshot 2026-12-16 at 10 31 26 AM" src="https://github.com/user-attachments/assets/bdc81fe9-1b13-4b84-8536-911607733a7d" />
+
 ---
 
 ## 🏗️ System Architecture
